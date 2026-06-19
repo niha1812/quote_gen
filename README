@@ -1,0 +1,56 @@
+📝 Random Quote Generator
+
+A simple and interactive Random Quote Generator built using Python and Tkinter. The application displays motivational quotes along with their authors and generates a new quote every time the user clicks the Generate Quote button.
+
+✨ Features
+🎯 Displays motivational quotes with author names.
+🔄 Generates a new random quote on each button click.
+🖥️ User-friendly graphical interface built with Tkinter.
+⚡ Lightweight and easy to run.
+📚 Great beginner project for learning Python GUI development.
+
+🛠️ Technologies Used
+Python
+Tkinter
+Random Module
+
+📂 Project Structure
+quote_gen/
+│
+├── main.py          # Main application file
+├── quotes.py        # Collection of quotes (if applicable)
+├── README.md        # Project documentation
+└── requirements.txt # Dependencies (optional)
+
+🚀 Installation
+
+Clone the repository:
+git clone https://github.com/niha1812/quote_gen.git
+Navigate to the project directory:
+cd quote_gen
+Run the application:
+python main.py
+
+📸 Output
+Displays a motivational quote and its author.
+Clicking the Generate Quote button instantly shows a new quote.
+
+📖 Sample Quotes
+
+"The future belongs to those who believe in the beauty of their dreams."
+— Eleanor Roosevelt
+
+"Success is not final, failure is not fatal: it is the courage to continue that counts."
+— Winston Churchill
+
+"Believe you can and you're halfway there."
+— Theodore Roosevelt
+
+🎓 Learning Outcomes
+
+This project helps you understand:
+
+GUI development with Tkinter.
+Event handling using buttons.
+Working with Python lists and the random module.
+Creating interactive desktop applications.
